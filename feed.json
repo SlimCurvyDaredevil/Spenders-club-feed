@@ -1,8 +1,40 @@
 {
   "username": "spenders_club",
-  "updated_at": "2026-12-30T08:18:30.234952+00:00",
+  "updated_at": "2026-12-30T22:17:15.675196+00:00",
   "source": "fxtwitter",
   "posts": [
+    {
+      "id": "2138336426462720318",
+      "text": "@solana @phantom @JupiterExchange Every pair is custom made to order.\n\nA new uniform that puts the color, characters and culture of Solana on your feet.",
+      "url": "https://x.com/spenders_club/status/2138336426462720318",
+      "created_at": "Wed Dec 30 18:08:27 +0000 2026",
+      "images": [
+        "https://pbs.twimg.com/media/HazlpbyWcAAhzHi.jpg?name=orig"
+      ]
+    },
+    {
+      "id": "2138336428337569918",
+      "text": "@solana @phantom @JupiterExchange For the people and organizations who give the chain its character.\n\nYou’re part of what makes this world worth putting on a shoe.",
+      "url": "https://x.com/spenders_club/status/2138336428337569918",
+      "created_at": "Wed Dec 30 18:08:27 +0000 2026",
+      "images": []
+    },
+    {
+      "id": "2138336315607318998",
+      "text": "October 5, 2026.\n\nSOLOMON 1\n\nA very special take on the Salomon XT-6, honoring its trail DNA with the iconic Solana gradient and custom charms celebrating projects built on the chain.\n\nWith love for @solana, @phantom and @JupiterExchange.",
+      "url": "https://x.com/spenders_club/status/2138336315607318998",
+      "created_at": "Wed Dec 30 18:08:00 +0000 2026",
+      "images": [
+        "https://pbs.twimg.com/media/Hazli3MWsAADJ9G.jpg?name=orig"
+      ]
+    },
+    {
+      "id": "2138280644795052036",
+      "text": "👁️",
+      "url": "https://x.com/spenders_club/status/2138280644795052036",
+      "created_at": "Wed Dec 30 14:26:47 +0000 2026",
+      "images": []
+    },
     {
       "id": "2138063701479489888",
       "text": "On exhibition until September 22.\n\nOracle has left ARK/8. Where to next?\n\nKeep speculating.",
@@ -50,56 +82,6 @@
       "url": "https://x.com/solanaspaces/status/2137976536057688391",
       "created_at": "Tue Dec 29 18:18:22 +0000 2026",
       "images": []
-    },
-    {
-      "id": "2137974693252460706",
-      "text": "@solanaspaces @solana The draft class showed up.\n\nHODLERS. OPOS. BUIDLERS.",
-      "url": "https://x.com/spenders_club/status/2137974693252460706",
-      "created_at": "Tue Dec 29 18:11:03 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/HaucpywXcAEu2zW.jpg?name=orig"
-      ]
-    },
-    {
-      "id": "2137974687837622607",
-      "text": "@solanaspaces @solana A year of shirts, on one wall.",
-      "url": "https://x.com/spenders_club/status/2137974687837622607",
-      "created_at": "Tue Dec 29 18:11:01 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/HaucpeQXsAA2qjn.jpg?name=orig"
-      ]
-    },
-    {
-      "id": "2137974665196830808",
-      "text": "August 29, 2026.\n\nSOLANA SUMMER HOUSE\n\nOne day in Los Angeles.\n\nWith @solanaspaces and @solana.",
-      "url": "https://x.com/spenders_club/status/2137974665196830808",
-      "created_at": "Tue Dec 29 18:10:56 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/HaucoHoW4AAIRz5.jpg?name=orig"
-      ]
-    },
-    {
-      "id": "2137851067144843652",
-      "text": "a deep, wide trench is the moat.",
-      "url": "https://x.com/spenders_club/status/2137851067144843652",
-      "created_at": "Tue Dec 29 09:59:48 +0000 2026",
-      "images": []
-    },
-    {
-      "id": "2137791372342026537",
-      "text": "When does probability become information?\nWhen does information become belief?\nAnd when does belief become a bet?\n\nORACLE\nwith ARK/8",
-      "url": "https://x.com/spenders_club/status/2137791372342026537",
-      "created_at": "Tue Dec 29 06:02:36 +0000 2026",
-      "images": []
-    },
-    {
-      "id": "2136448399876710817",
-      "text": "CZ 🤙",
-      "url": "https://x.com/martinvmorales/status/2136448399876710817",
-      "created_at": "Fri Dec 25 13:06:06 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/HaYChDmaIAA1FxZ.jpg?name=orig"
-      ]
     }
   ]
 }
