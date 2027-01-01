@@ -1,8 +1,15 @@
 {
   "username": "spenders_club",
-  "updated_at": "2026-12-31T23:03:21.554708+00:00",
+  "updated_at": "2027-01-01T03:47:08.146493+00:00",
   "source": "fxtwitter",
   "posts": [
+    {
+      "id": "2138774742211682668",
+      "text": "happy new year spenders 🌎❤️🌊",
+      "url": "https://x.com/spenders_club/status/2138774742211682668",
+      "created_at": "Thu Dec 31 23:10:09 +0000 2026",
+      "images": []
+    },
     {
       "id": "2138761323802501133",
       "text": "@spenders_club @MiggyCryptoX @avax @avax we quite enjoy spenders club",
@@ -55,47 +62,38 @@
       "images": []
     },
     {
-      "id": "2138435807094460581",
-      "text": "@spenders_club Spenders spends well.",
-      "url": "https://x.com/abukreates/status/2138435807094460581",
-      "created_at": "Thu Dec 31 00:43:21 +0000 2026",
+      "id": "2138426062740627730",
+      "text": "@winternet @NeverGoon BUIDLERS.\n\nManifested it. Built it. Wore it.\n\n@itsthatgigi drafted for ETH.",
+      "url": "https://x.com/spenders_club/status/2138426062740627730",
+      "created_at": "Thu Dec 31 00:04:38 +0000 2026",
+      "images": [
+        "https://pbs.twimg.com/media/Ha03K7NWEAA3IAZ.jpg?name=orig"
+      ]
+    },
+    {
+      "id": "2138788827628007448",
+      "text": "@HyperliquidX @Hypurr @annelisa Everyone recognizes the Monogram. The right people recognize Hypurr.\n\nBuilt to be carried, not explained.",
+      "url": "https://x.com/spenders_club/status/2138788827628007448",
+      "created_at": "Fri Jan 01 00:06:07 +0000 2027",
+      "images": [
+        "https://pbs.twimg.com/media/Ha6BGqLXgAAWi9b.jpg?name=orig"
+      ]
+    },
+    {
+      "id": "2138788822372520418",
+      "text": "@HyperliquidX @Hypurr @annelisa Quantum computers may eventually break elliptic curves.\n\nThey have never once broken a Monogram.",
+      "url": "https://x.com/spenders_club/status/2138788822372520418",
+      "created_at": "Fri Jan 01 00:06:06 +0000 2027",
+      "images": [
+        "https://pbs.twimg.com/media/Ha6BGUdXIAEzGT6.jpg?name=orig"
+      ]
+    },
+    {
+      "id": "2138788783604584763",
+      "text": "December 7, 2026.\n\nSCHRÖDINGER'S FLASK\n\nJeff makes the mistake of explaining Schrödinger’s cat to Hypurr over dinner.\n\nIt starts innocently enough.\n\nWith @HyperliquidX and @hypurr, starring @annelisa.",
+      "url": "https://x.com/spenders_club/status/2138788783604584763",
+      "created_at": "Fri Jan 01 00:05:57 +0000 2027",
       "images": []
-    },
-    {
-      "id": "2138426110094286885",
-      "text": "Made in Los Angeles with Broadway Knitting Mills, who have been handcrafting varsity jackets since 1923. One of the last makers in America where every patch is still made in-house by dedicated chainstitch specialists.\n\nFelt appliqué, chenille, chainstitch, hand-embroidered patches. The jacket carries the weight of that history in every stitch.",
-      "url": "https://x.com/spenders_club/status/2138426110094286885",
-      "created_at": "Thu Dec 31 00:04:49 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/Ha03No3WwAA16gI.jpg?name=orig"
-      ]
-    },
-    {
-      "id": "2138426103546908684",
-      "text": "@winternet @NeverGoon @itsthatgigi The jacket is the draft pick. The cap is the allegiance.",
-      "url": "https://x.com/spenders_club/status/2138426103546908684",
-      "created_at": "Thu Dec 31 00:04:47 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/Ha03Mh-XgAE5YBe.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha03M26WgAASJu7.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha03NPUWkAAg4gD.jpg?name=orig"
-      ]
-    },
-    {
-      "id": "2138425998064353721",
-      "text": "Each protocol received a jacket. Each jacket received a first pick.\n\nThis is the draft class.",
-      "url": "https://x.com/spenders_club/status/2138425998064353721",
-      "created_at": "Thu Dec 31 00:04:22 +0000 2026",
-      "images": []
-    },
-    {
-      "id": "2138425963788566812",
-      "text": "June 19, 2026.\n\nREADY LAYER 1\n\nThe unofficial uniform of an unofficial league.\n\nThree legendary Layer 1 protocols drafted into the physical world. Bitcoin. Solana. Ethereum.",
-      "url": "https://x.com/spenders_club/status/2138425963788566812",
-      "created_at": "Thu Dec 31 00:04:14 +0000 2026",
-      "images": [
-        "https://pbs.twimg.com/media/Ha03FG1WAAAtess.jpg?name=orig"
-      ]
     }
   ]
 }
